@@ -35,7 +35,9 @@ agy plugin install .
 1. Enter the two values the plugin asks for:
    - **Relativity aiR hostname:** your instance hostname, for example `yourinstance.relativity.one`. Leave out `https://`, `/mcp` and any trailing slash.
    - **Relativity OAuth2 Client ID:** the Client ID from the step above.
-2. Select **Authenticate**, sign in to Relativity aiR in the browser window that opens, then paste the authorization code Antigravity shows into **Enter authorization code**.
+2. On the plugin's **Accounts** tab, select **Authenticate** (or **Restart sign-in**), sign in to Relativity aiR in the browser window that opens, then paste the authorization code into **Paste code** and click **Submit**.
+
+For a fuller walkthrough, including troubleshooting, see [docs/antigravity-setup.md](docs/antigravity-setup.md).
 
 To check the connection, ask: *Am I connected to Relativity aiR? Which instance?*
 
@@ -46,6 +48,7 @@ To check the connection, ask: *Am I connected to Relativity aiR? Which instance?
 | `plugin.json` | Plugin manifest |
 | `mcp_config.json` | Remote MCP server (`https://<host>/mcp`) with OAuth and the two setup variables |
 | `assets/logo.png` | Plugin logo |
+| `docs/antigravity-setup.md` | Setup page: OAuth2 client, install, sign-in and troubleshooting |
 
 ## Validate locally
 
