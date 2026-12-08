@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "relativity",
+  "displayName": "Relativity aiR",
+  "description": "Connect Antigravity to your Relativity aiR instance through the Relativity MCP server. Search and manage workspaces, matters, users and usage reports with your own Relativity permissions.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Am I connected to Relativity aiR? Which instance?",
+    "List the workspaces I have access to in Relativity",
+    "Summarize this month's usage report for my Relativity instance"
+  ],
+  "author": {
+    "name": "Relativity",
+    "url": "https://www.relativity.com"
+  },
+  "homepage": "https://help.relativity.com/RelativityaiR/Content/Relativity/MCP/Google_Gemini.htm",
+  "repository": "https://github.com/relativitydev/relativity-antigravity-plugin",
+  "keywords": ["relativity", "ediscovery", "legal", "mcp"]
+}

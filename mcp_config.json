@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "relativity": {
+      "serverUrl": "https://${RELATIVITY_HOST}/mcp",
+      "oauth": {
+        "clientId": "${RELATIVITY_OAUTH_CLIENT_ID}"
+      },
+      "variables": [
+        {
+          "name": "RELATIVITY_HOST",
+          "title": "Relativity aiR hostname",
+          "description": "Hostname only, for example yourinstance.relativity.one. Do not include https://, /mcp or a trailing slash.",
+          "link": "https://help.relativity.com/RelativityaiR/Content/Relativity/MCP/Google_Gemini.htm"
+        },
+        {
+          "name": "RELATIVITY_OAUTH_CLIENT_ID",
+          "title": "Relativity OAuth2 Client ID",
+          "description": "Client ID of a Code-flow OAuth2 client in your Relativity instance with the redirect URL https://antigravity.google/oauth-callback.",
+          "link": "https://help.relativity.com/RelativityaiR/Content/Relativity/MCP/Google_Gemini.htm"
+        }
+      ]
+    }
+  }
+}
