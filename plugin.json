@@ -4,7 +4,7 @@
   "displayName": "Relativity aiR",
   "description": "Connect Antigravity to your Relativity aiR instance through the Relativity MCP server. Search and manage workspaces, matters, users and usage reports with your own Relativity permissions.",
   "version": "0.1.0",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Am I connected to Relativity aiR? Which instance?",
     "List the workspaces I have access to in Relativity",

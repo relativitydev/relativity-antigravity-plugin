@@ -45,7 +45,7 @@ To check the connection, ask: *Am I connected to Relativity aiR? Which instance?
 |---|---|
 | `plugin.json` | Plugin manifest |
 | `mcp_config.json` | Remote MCP server (`https://<host>/mcp`) with OAuth and the two setup variables |
-| `assets/logo.svg` | Plugin logo |
+| `assets/logo.png` | Plugin logo |
 
 ## Validate locally
 
